@@ -1,0 +1,110 @@
+experiment,variant,size,median_ns,p10_ns,p90_ns,rounds,operations
+"Find low stock, typical","Lookup",1000,2148.74,2136.56,2188.64,31,1
+"Find low stock, typical","Scan",1000,10144.53,9901.03,10872.41,31,1
+"Find low stock, typical","Lookup",4000,8224.61,8171.71,8402.18,31,1
+"Find low stock, typical","Scan",4000,51453.13,50371.75,54998.05,31,1
+"Find low stock, typical","Lookup",16000,44250.00,35445.31,44714.84,31,1
+"Find low stock, typical","Scan",16000,310322.88,305401.13,332687.50,31,1
+"Find low stock, typical","Lookup",64000,139112.00,136955.69,147721.38,31,1
+"Find low stock, typical","Scan",64000,1499646.00,1470166.50,1809187.50,31,1
+"Find low stock, 10 low","Lookup",1000,111.92,106.74,117.55,31,1
+"Find low stock, 10 low","Scan",1000,6515.22,6422.36,6607.75,31,1
+"Find low stock, 10 low","Lookup",4000,103.44,101.13,107.09,31,1
+"Find low stock, 10 low","Scan",4000,26571.61,26370.12,27063.16,31,1
+"Find low stock, 10 low","Lookup",16000,107.28,101.95,112.41,31,1
+"Find low stock, 10 low","Scan",16000,116113.28,113554.69,117483.09,31,1
+"Find low stock, 10 low","Lookup",64000,103.10,101.45,108.07,31,1
+"Find low stock, 10 low","Scan",64000,448093.75,442000.00,481687.50,31,1
+"Search, common words","Word index",100,2525.53,2455.73,2674.48,31,5
+"Search, common words","Scan",100,60346.88,59550.00,65072.93,31,5
+"Search, common words","Word index",1000,25568.75,23839.58,29723.95,31,5
+"Search, common words","Scan",1000,801483.40,761866.80,929025.00,31,5
+"Search, common words","Word index",10000,333420.80,308308.40,441058.40,31,5
+"Search, common words","Scan",10000,9003450.00,8364891.80,11858350.00,31,5
+"Search, common words","Word index",50000,2130450.00,1903050.00,2781550.00,31,5
+"Search, common words","Scan",50000,43832350.00,41421316.60,48239400.00,31,5
+"Search, specific","Word index",100,1168.85,1152.86,1196.26,31,5
+"Search, specific","Scan",100,59347.90,58463.53,68214.60,31,5
+"Search, specific","Word index",1000,5175.46,5126.17,5399.02,31,5
+"Search, specific","Scan",1000,745900.00,738075.00,783025.00,31,5
+"Search, specific","Word index",10000,72471.88,68362.50,80151.05,31,5
+"Search, specific","Scan",10000,8125883.40,7938441.60,8793525.00,31,5
+"Search, specific","Word index",50000,560975.00,455616.60,780025.00,31,5
+"Search, specific","Scan",50000,42278916.60,40608116.60,79513158.20,31,5
+"Change a score","Heap with positions",200,194.17,189.58,199.17,31,100
+"Change a score","PriorityQueue",200,161.67,159.17,170.42,31,100
+"Change a score","PriorityQueue, stale entries",200,155.41,151.66,162.92,31,100
+"Change a score","Sorted list",200,2446.67,2440.84,2479.59,31,100
+"Change a score","Heap with positions",1000,282.92,275.42,314.17,31,100
+"Change a score","PriorityQueue",1000,261.25,256.25,272.50,31,100
+"Change a score","PriorityQueue, stale entries",1000,180.42,174.17,195.00,31,100
+"Change a score","Sorted list",1000,10161.67,10107.92,10280.00,31,100
+"Change a score","Heap with positions",10000,468.75,432.08,587.92,31,100
+"Change a score","PriorityQueue",10000,1074.16,1038.34,1202.08,31,100
+"Change a score","PriorityQueue, stale entries",10000,279.59,257.91,317.08,31,100
+"Change a score","Sorted list",10000,96397.92,95045.83,101422.50,31,100
+"Change a score","Heap with positions",50000,978.33,917.08,1405.83,31,100
+"Change a score","PriorityQueue",50000,4513.75,4449.58,4760.00,31,100
+"Change a score","PriorityQueue, stale entries",50000,444.58,406.66,769.16,31,100
+"Change a score","Sorted list",50000,612796.67,580324.17,791565.41,31,100
+"Cancel a request","Heap with positions",200,189.59,186.25,199.16,31,100
+"Cancel a request","PriorityQueue",200,110.83,109.17,115.42,31,100
+"Cancel a request","PriorityQueue, stale entries",200,102.50,101.66,108.75,31,100
+"Cancel a request","Sorted list",200,55.84,53.75,62.09,31,100
+"Cancel a request","Heap with positions",1000,344.17,314.58,380.42,31,100
+"Cancel a request","PriorityQueue",1000,206.66,200.00,308.75,31,100
+"Cancel a request","PriorityQueue, stale entries",1000,129.58,122.92,147.50,31,100
+"Cancel a request","Sorted list",1000,165.42,159.17,206.25,31,100
+"Cancel a request","Heap with positions",10000,542.91,520.42,591.67,31,100
+"Cancel a request","PriorityQueue",10000,868.33,851.25,882.50,31,100
+"Cancel a request","PriorityQueue, stale entries",10000,207.08,196.67,232.91,31,100
+"Cancel a request","Sorted list",10000,1332.92,1299.17,1372.09,31,100
+"Cancel a request","Heap with positions",50000,1020.00,961.66,1333.75,31,100
+"Cancel a request","PriorityQueue",50000,3962.50,3927.50,4195.42,31,100
+"Cancel a request","PriorityQueue, stale entries",50000,357.50,326.67,572.92,31,100
+"Cancel a request","Sorted list",50000,6794.17,6753.34,6887.92,31,100
+"Serve everything in order","Heap with positions",200,348.34,347.08,371.25,31,200
+"Serve everything in order","Sort once",200,133.96,132.71,136.46,31,200
+"Serve everything in order","Heap with positions",1000,509.63,504.96,535.79,31,1000
+"Serve everything in order","Sort once",1000,206.17,202.58,212.21,31,1000
+"Serve everything in order","Heap with positions",10000,840.30,796.24,882.51,31,10000
+"Serve everything in order","Sort once",10000,292.81,290.39,319.42,31,10000
+"Serve everything in order","Heap with positions",50000,1176.78,1115.44,1473.28,31,50000
+"Serve everything in order","Sort once",50000,387.17,370.32,436.90,31,50000
+"Rescore everything","Rebuild bottom up",200,57.71,56.46,64.17,31,200
+"Rescore everything","Update one at a time",200,102.29,101.46,107.50,31,200
+"Rescore everything","Rebuild bottom up",1000,89.17,85.88,99.88,31,1000
+"Rescore everything","Update one at a time",1000,150.25,144.46,176.46,31,1000
+"Rescore everything","Rebuild bottom up",10000,98.93,95.66,103.88,31,10000
+"Rescore everything","Update one at a time",10000,158.87,155.69,164.13,31,10000
+"Rescore everything","Rebuild bottom up",50000,187.73,174.27,250.05,31,50000
+"Rescore everything","Update one at a time",50000,244.45,231.37,283.36,31,50000
+"Change store stock","Rescore affected",1000,167.08,124.17,406.25,31,100
+"Change store stock","Rescore everything",1000,25386.25,24705.00,42314.58,31,100
+"Change store stock","Rescore affected",4000,578.33,133.33,731.25,31,100
+"Change store stock","Rescore everything",4000,115524.17,113363.75,138046.67,31,100
+"Change store stock","Rescore affected",16000,804.59,169.58,882.50,31,100
+"Change store stock","Rescore everything",16000,597045.42,576066.67,653208.33,31,100
+"Daily demand","Daily totals",10080,224.01,218.16,230.62,31,5
+"Daily demand","Scan the history",10080,54366.80,53625.00,54908.40,31,5
+"Daily demand","Daily totals",100800,229.03,222.86,247.64,31,5
+"Daily demand","Scan the history",100800,533233.20,529883.40,548758.40,31,5
+"Daily demand","Daily totals",1008000,227.05,217.90,269.38,31,5
+"Daily demand","Scan the history",1008000,5317850.00,5290483.20,5335933.40,31,5
+"Highest 10","Heap of 10",100,819.17,808.76,918.95,31,1
+"Highest 10","Sort everything",100,2108.24,2091.96,2475.91,31,1
+"Highest 10","Heap of 10",1000,2946.29,2936.69,3021.57,31,1
+"Highest 10","Sort everything",1000,42999.36,42242.83,50565.09,31,1
+"Highest 10","Heap of 10",10000,21722.34,21524.09,23144.53,31,1
+"Highest 10","Sort everything",10000,1190542.00,1168375.00,1260646.00,31,1
+"Highest 10","Heap of 10",100000,220708.38,219044.25,225112.00,31,1
+"Highest 10","Sort everything",100000,15762292.00,15682666.00,16052458.00,31,1
+"Plan an allocation","First come",157,140333.00,137958.50,144417.00,31,1
+"Plan an allocation","Priority",157,134395.75,133026.00,138125.00,31,1
+"Plan an allocation","Fair share",157,141619.75,140333.25,145421.88,31,1
+"Plan an allocation","First come",1840,2159583.00,2139875.00,2245583.00,31,1
+"Plan an allocation","Priority",1840,2051917.00,2033625.00,2068750.00,31,1
+"Plan an allocation","Fair share",1840,2203666.00,2176083.00,2404000.00,31,1
+"Plan an allocation","First come",11337,18508833.00,17591167.00,23125542.00,31,1
+"Plan an allocation","Priority",11337,16683583.00,16190208.00,23521458.00,31,1
+"Plan an allocation","Fair share",11337,17492125.00,16996417.00,26710417.00,31,1

@@ -1,0 +1,180 @@
+Java 26, Java HotSpot(TM) 64-Bit Server VM
+System Mac OS X 26.6.2 aarch64, 8 processors, 2,048 MB maximum memory
+500 ms of warm up and 31 timed rounds for each, seed 42 for timings
+Seeds 1 to 30 of the medium network for plans and trading, 28 days of trading
+
+Find low stock, typical (median, then 10th to 90th percentile, then times the fastest)
+      1,000  Lookup                              2.1 us  (2.1 us to 2.2 us)  1.0x
+      1,000  Scan                               10.1 us  (9.9 us to 10.9 us)  4.7x
+      4,000  Lookup                              8.2 us  (8.2 us to 8.4 us)  1.0x
+      4,000  Scan                               51.5 us  (50.4 us to 55.0 us)  6.3x
+     16,000  Lookup                             44.3 us  (35.4 us to 44.7 us)  1.0x
+     16,000  Scan                              310.3 us  (305.4 us to 332.7 us)  7.0x
+     64,000  Lookup                            139.1 us  (137.0 us to 147.7 us)  1.0x
+     64,000  Scan                                1.5 ms  (1.5 ms to 1.8 ms)  10.8x
+
+Find low stock, 10 low (median, then 10th to 90th percentile, then times the fastest)
+      1,000  Lookup                              112 ns  (107 ns to 118 ns)  1.0x
+      1,000  Scan                                6.5 us  (6.4 us to 6.6 us)  58.2x
+      4,000  Lookup                              103 ns  (101 ns to 107 ns)  1.0x
+      4,000  Scan                               26.6 us  (26.4 us to 27.1 us)  256.9x
+     16,000  Lookup                              107 ns  (102 ns to 112 ns)  1.0x
+     16,000  Scan                              116.1 us  (113.6 us to 117.5 us)  1082.4x
+     64,000  Lookup                              103 ns  (101 ns to 108 ns)  1.0x
+     64,000  Scan                              448.1 us  (442.0 us to 481.7 us)  4346.2x
+
+Search, common words (median, then 10th to 90th percentile, then times the fastest)
+        100  Word index                          2.5 us  (2.5 us to 2.7 us)  1.0x
+        100  Scan                               60.3 us  (59.6 us to 65.1 us)  23.9x
+      1,000  Word index                         25.6 us  (23.8 us to 29.7 us)  1.0x
+      1,000  Scan                              801.5 us  (761.9 us to 929.0 us)  31.3x
+     10,000  Word index                        333.4 us  (308.3 us to 441.1 us)  1.0x
+     10,000  Scan                                9.0 ms  (8.4 ms to 11.9 ms)  27.0x
+     50,000  Word index                          2.1 ms  (1.9 ms to 2.8 ms)  1.0x
+     50,000  Scan                               43.8 ms  (41.4 ms to 48.2 ms)  20.6x
+
+Search, specific (median, then 10th to 90th percentile, then times the fastest)
+        100  Word index                          1.2 us  (1.2 us to 1.2 us)  1.0x
+        100  Scan                               59.3 us  (58.5 us to 68.2 us)  50.8x
+      1,000  Word index                          5.2 us  (5.1 us to 5.4 us)  1.0x
+      1,000  Scan                              745.9 us  (738.1 us to 783.0 us)  144.1x
+     10,000  Word index                         72.5 us  (68.4 us to 80.2 us)  1.0x
+     10,000  Scan                                8.1 ms  (7.9 ms to 8.8 ms)  112.1x
+     50,000  Word index                        561.0 us  (455.6 us to 780.0 us)  1.0x
+     50,000  Scan                               42.3 ms  (40.6 ms to 79.5 ms)  75.4x
+
+Change a score (median, then 10th to 90th percentile, then times the fastest)
+        200  Heap with positions                 194 ns  (190 ns to 199 ns)  1.2x
+        200  PriorityQueue                       162 ns  (159 ns to 170 ns)  1.0x
+        200  PriorityQueue, stale entries        155 ns  (152 ns to 163 ns)  1.0x
+        200  Sorted list                         2.4 us  (2.4 us to 2.5 us)  15.7x
+      1,000  Heap with positions                 283 ns  (275 ns to 314 ns)  1.6x
+      1,000  PriorityQueue                       261 ns  (256 ns to 273 ns)  1.4x
+      1,000  PriorityQueue, stale entries        180 ns  (174 ns to 195 ns)  1.0x
+      1,000  Sorted list                        10.2 us  (10.1 us to 10.3 us)  56.3x
+     10,000  Heap with positions                 469 ns  (432 ns to 588 ns)  1.7x
+     10,000  PriorityQueue                       1.1 us  (1.0 us to 1.2 us)  3.8x
+     10,000  PriorityQueue, stale entries        280 ns  (258 ns to 317 ns)  1.0x
+     10,000  Sorted list                        96.4 us  (95.0 us to 101.4 us)  344.8x
+     50,000  Heap with positions                 978 ns  (917 ns to 1.4 us)  2.2x
+     50,000  PriorityQueue                       4.5 us  (4.4 us to 4.8 us)  10.2x
+     50,000  PriorityQueue, stale entries        445 ns  (407 ns to 769 ns)  1.0x
+     50,000  Sorted list                       612.8 us  (580.3 us to 791.6 us)  1378.4x
+
+Cancel a request (median, then 10th to 90th percentile, then times the fastest)
+        200  Heap with positions                 190 ns  (186 ns to 199 ns)  3.4x
+        200  PriorityQueue                       111 ns  (109 ns to 115 ns)  2.0x
+        200  PriorityQueue, stale entries        103 ns  (102 ns to 109 ns)  1.8x
+        200  Sorted list                          56 ns  (54 ns to 62 ns)  1.0x
+      1,000  Heap with positions                 344 ns  (315 ns to 380 ns)  2.7x
+      1,000  PriorityQueue                       207 ns  (200 ns to 309 ns)  1.6x
+      1,000  PriorityQueue, stale entries        130 ns  (123 ns to 148 ns)  1.0x
+      1,000  Sorted list                         165 ns  (159 ns to 206 ns)  1.3x
+     10,000  Heap with positions                 543 ns  (520 ns to 592 ns)  2.6x
+     10,000  PriorityQueue                       868 ns  (851 ns to 883 ns)  4.2x
+     10,000  PriorityQueue, stale entries        207 ns  (197 ns to 233 ns)  1.0x
+     10,000  Sorted list                         1.3 us  (1.3 us to 1.4 us)  6.4x
+     50,000  Heap with positions                 1.0 us  (962 ns to 1.3 us)  2.9x
+     50,000  PriorityQueue                       4.0 us  (3.9 us to 4.2 us)  11.1x
+     50,000  PriorityQueue, stale entries        358 ns  (327 ns to 573 ns)  1.0x
+     50,000  Sorted list                         6.8 us  (6.8 us to 6.9 us)  19.0x
+
+Serve everything in order (median, then 10th to 90th percentile, then times the fastest)
+        200  Heap with positions                 348 ns  (347 ns to 371 ns)  2.6x
+        200  Sort once                           134 ns  (133 ns to 136 ns)  1.0x
+      1,000  Heap with positions                 510 ns  (505 ns to 536 ns)  2.5x
+      1,000  Sort once                           206 ns  (203 ns to 212 ns)  1.0x
+     10,000  Heap with positions                 840 ns  (796 ns to 883 ns)  2.9x
+     10,000  Sort once                           293 ns  (290 ns to 319 ns)  1.0x
+     50,000  Heap with positions                 1.2 us  (1.1 us to 1.5 us)  3.0x
+     50,000  Sort once                           387 ns  (370 ns to 437 ns)  1.0x
+
+Rescore everything (median, then 10th to 90th percentile, then times the fastest)
+        200  Rebuild bottom up                    58 ns  (56 ns to 64 ns)  1.0x
+        200  Update one at a time                102 ns  (101 ns to 108 ns)  1.8x
+      1,000  Rebuild bottom up                    89 ns  (86 ns to 100 ns)  1.0x
+      1,000  Update one at a time                150 ns  (144 ns to 176 ns)  1.7x
+     10,000  Rebuild bottom up                    99 ns  (96 ns to 104 ns)  1.0x
+     10,000  Update one at a time                159 ns  (156 ns to 164 ns)  1.6x
+     50,000  Rebuild bottom up                   188 ns  (174 ns to 250 ns)  1.0x
+     50,000  Update one at a time                244 ns  (231 ns to 283 ns)  1.3x
+
+Change store stock (median, then 10th to 90th percentile, then times the fastest)
+      1,000  Rescore affected                    167 ns  (124 ns to 406 ns)  1.0x
+      1,000  Rescore everything                 25.4 us  (24.7 us to 42.3 us)  151.9x
+      4,000  Rescore affected                    578 ns  (133 ns to 731 ns)  1.0x
+      4,000  Rescore everything                115.5 us  (113.4 us to 138.0 us)  199.8x
+     16,000  Rescore affected                    805 ns  (170 ns to 883 ns)  1.0x
+     16,000  Rescore everything                597.0 us  (576.1 us to 653.2 us)  742.0x
+
+Daily demand (median, then 10th to 90th percentile, then times the fastest)
+     10,080  Daily totals                        224 ns  (218 ns to 231 ns)  1.0x
+     10,080  Scan the history                   54.4 us  (53.6 us to 54.9 us)  242.7x
+    100,800  Daily totals                        229 ns  (223 ns to 248 ns)  1.0x
+    100,800  Scan the history                  533.2 us  (529.9 us to 548.8 us)  2328.2x
+  1,008,000  Daily totals                        227 ns  (218 ns to 269 ns)  1.0x
+  1,008,000  Scan the history                    5.3 ms  (5.3 ms to 5.3 ms)  23421.0x
+
+Highest 10 (median, then 10th to 90th percentile, then times the fastest)
+        100  Heap of 10                          819 ns  (809 ns to 919 ns)  1.0x
+        100  Sort everything                     2.1 us  (2.1 us to 2.5 us)  2.6x
+      1,000  Heap of 10                          2.9 us  (2.9 us to 3.0 us)  1.0x
+      1,000  Sort everything                    43.0 us  (42.2 us to 50.6 us)  14.6x
+     10,000  Heap of 10                         21.7 us  (21.5 us to 23.1 us)  1.0x
+     10,000  Sort everything                     1.2 ms  (1.2 ms to 1.3 ms)  54.8x
+    100,000  Heap of 10                        220.7 us  (219.0 us to 225.1 us)  1.0x
+    100,000  Sort everything                    15.8 ms  (15.7 ms to 16.1 ms)  71.4x
+
+Plan an allocation (median, then 10th to 90th percentile, then times the fastest)
+        157  First come                        140.3 us  (138.0 us to 144.4 us)  1.0x
+        157  Priority                          134.4 us  (133.0 us to 138.1 us)  1.0x
+        157  Fair share                        141.6 us  (140.3 us to 145.4 us)  1.1x
+      1,840  First come                          2.2 ms  (2.1 ms to 2.2 ms)  1.1x
+      1,840  Priority                            2.1 ms  (2.0 ms to 2.1 ms)  1.0x
+      1,840  Fair share                          2.2 ms  (2.2 ms to 2.4 ms)  1.1x
+     11,337  First come                         18.5 ms  (17.6 ms to 23.1 ms)  1.1x
+     11,337  Priority                           16.7 ms  (16.2 ms to 23.5 ms)  1.0x
+     11,337  Fair share                         17.5 ms  (17.0 ms to 26.7 ms)  1.0x
+
+One plan (mean, standard deviation, then the difference from First come)
+  Units sent             First come   120,498.800   9,698.130
+  Units sent             Priority     120,498.800   9,698.130   +0.0000, higher on 0 and lower on 0
+  Units sent             Fair share   120,498.800   9,698.130   +0.0000, higher on 0 and lower on 0
+  Filled in full         First come     1,646.167      37.397
+  Filled in full         Priority       1,642.000      37.254   -4.1667, higher on 1 and lower on 29
+  Filled in full         Fair share     1,546.567      43.587   -99.6000, higher on 0 and lower on 30
+  Got nothing            First come       135.700      25.886
+  Got nothing            Priority         139.633      25.956   +3.9333, higher on 29 and lower on 1
+  Got nothing            Fair share         0.133       0.571   -135.5667, higher on 0 and lower on 30
+  Scarce: urgent filled  First come         0.477       0.121
+  Scarce: urgent filled  Priority           0.850       0.087   +0.3737, higher on 30 and lower on 0
+  Scarce: urgent filled  Fair share         0.600       0.089   +0.1228, higher on 28 and lower on 2
+  Scarce: by priority    First come         0.554       0.053
+  Scarce: by priority    Priority           0.572       0.052   +0.0179, higher on 30 and lower on 0
+  Scarce: by priority    Fair share         0.511       0.056   -0.0431, higher on 0 and lower on 30
+  Scarce: fairness       First come         0.481       0.036
+  Scarce: fairness       Priority           0.466       0.034   -0.0146, higher on 1 and lower on 29
+  Scarce: fairness       Fair share         0.801       0.021   +0.3201, higher on 30 and lower on 0
+  Scarce: worst store    First come         0.022       0.036
+  Scarce: worst store    Priority           0.029       0.048   +0.0071, higher on 9 and lower on 7
+  Scarce: worst store    Fair share         0.245       0.059   +0.2224, higher on 30 and lower on 0
+  Average distance       First come        28.412       4.014
+  Average distance       Priority          28.425       3.996   +0.0131, higher on 16 and lower on 14
+  Average distance       Fair share        28.270       4.034   -0.1424, higher on 3 and lower on 27
+
+Weeks of trading (mean, standard deviation, then the difference from First come)
+  Customers served       First come         0.899       0.019
+  Customers served       Priority           0.899       0.019   +0.0001, higher on 29 and lower on 1
+  Customers served       Fair share         0.900       0.019   +0.0009, higher on 26 and lower on 4
+  Worst store served     First come         0.881       0.022
+  Worst store served     Priority           0.887       0.021   +0.0056, higher on 30 and lower on 0
+  Worst store served     Fair share         0.894       0.019   +0.0123, higher on 30 and lower on 0
+  Requests on time       First come         0.901       0.014
+  Requests on time       Priority           0.899       0.014   -0.0013, higher on 0 and lower on 30
+  Requests on time       Fair share         0.884       0.014   -0.0165, higher on 0 and lower on 30
+  Days to fill           First come         0.888       0.075
+  Days to fill           Priority           0.898       0.077   +0.0095, higher on 30 and lower on 0
+  Days to fill           Fair share         1.040       0.093   +0.1514, higher on 30 and lower on 0
+  Open at the end        First come     2,668.367     143.596
+  Open at the end        Priority       2,685.300     148.466   +16.9333, higher on 30 and lower on 0
+  Open at the end        Fair share     2,960.200     162.651   +291.8333, higher on 30 and lower on 0
